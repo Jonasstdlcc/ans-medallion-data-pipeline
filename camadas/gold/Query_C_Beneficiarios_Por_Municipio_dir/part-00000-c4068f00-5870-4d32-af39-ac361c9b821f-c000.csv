@@ -1,0 +1,647 @@
+municipio;total_beneficiarios;quantidade_registros
+SÃ£o Paulo;9819893;375386
+Campinas;1033156;104573
+Guarulhos;1014915;115316
+SÃ£o Bernardo do Campo;747585;96246
+Santo AndrÃ©;703793;99392
+Osasco;602913;94211
+Sorocaba;596797;68217
+SÃ£o JosÃ© dos Campos;579485;72466
+RibeirÃ£o Preto;560864;74540
+JundiaÃ­;444853;68568
+Santos;377284;67702
+Piracicaba;364089;45740
+MauÃ¡;331593;55177
+Diadema;307374;58176
+Barueri;294841;64784
+SÃ£o JosÃ© do Rio Preto;293172;46384
+Mogi das Cruzes;290441;55304
+Americana;263581;38335
+CarapicuÃ­ba;262336;56850
+Bauru;230873;37722
+Limeira;202414;30375
+Cotia;192089;51070
+SumarÃ©;191949;39841
+SÃ£o Vicente;189214;38764
+Indaiatuba;188137;41978
+JacareÃ­;186909;37295
+Suzano;183598;43622
+Itaquaquecetuba;181837;39724
+SÃ£o Carlos;179433;31280
+Praia Grande;178753;44107
+TaboÃ£o da Serra;173067;48963
+GuarujÃ¡;172635;36481
+TaubatÃ©;168075;37723
+Araraquara;164756;30940
+HortolÃ¢ndia;163036;34824
+SÃ£o Caetano do Sul;161971;49515
+Franca;154175;23067
+Santa BÃ¡rbara d'Oeste;137206;24942
+Rio Claro;135355;22115
+Itapevi;134784;34052
+Presidente Prudente;128120;22890
+Embu das Artes;127678;38116
+Atibaia;119494;29649
+MarÃ­lia;118307;23222
+Santana de ParnaÃ­ba;117481;39897
+Valinhos;113989;33264
+BraganÃ§a Paulista;106684;25913
+Itu;100998;27149
+SertÃ£ozinho;99620;16361
+AraÃ§atuba;98085;20924
+VÃ¡rzea Paulista;95409;21204
+PaulÃ­nia;94004;27780
+RibeirÃ£o Pires;92549;28400
+Mogi GuaÃ§u;90821;15782
+Pindamonhangaba;87530;20806
+Votorantim;87503;23475
+Araras;86618;17084
+Salto;84407;22703
+Cajamar;82750;23618
+Ferraz de Vasconcelos;78030;28127
+Jandira;77578;27896
+CubatÃ£o;77078;19582
+Francisco Morato;76819;22621
+Itatiba;73608;23872
+Franco da Rocha;73375;24465
+Botucatu;71878;13439
+Catanduva;71162;13656
+Itapecerica da Serra;70255;27673
+Vinhedo;68730;25009
+ArujÃ¡;65293;23330
+CaÃ§apava;64372;18161
+PoÃ¡;63241;24241
+Caieiras;61679;24312
+TatuÃ­;60730;13822
+Campo Limpo Paulista;56359;17808
+Itupeva;56240;19480
+MatÃ£o;55617;9632
+Lins;53093;12367
+Votuporanga;52947;11713
+Mogi Mirim;49723;13694
+Birigui;48123;10237
+Barretos;47848;13571
+GuaratinguetÃ¡;47847;15445
+Amparo;47611;8808
+Itapetininga;47587;14251
+Jaboticabal;46886;12708
+SÃ£o JoÃ£o da Boa Vista;46682;11825
+Caraguatatuba;45953;15697
+Nova Odessa;45849;15215
+Bebedouro;45035;9901
+Leme;44316;10032
+Lorena;44194;12225
+LenÃ§Ã³is Paulista;41485;8735
+CosmÃ³polis;40760;12128
+JaÃº;40317;12235
+Pirassununga;40313;10992
+SÃ£o Roque;39499;15802
+JaguariÃºna;39339;14159
+Cruzeiro;37879;7717
+MairiporÃ£;36653;17714
+Assis;36589;12196
+Capivari;36038;9085
+Itapira;35912;7164
+Monte Mor;35541;11776
+AvarÃ©;34886;8903
+Louveira;34551;13458
+Boituva;33909;11378
+CabreÃºva;33104;10352
+OrlÃ¢ndia;31468;6538
+Mairinque;31438;10438
+Porto Ferreira;31359;6384
+OlÃ­mpia;30864;8283
+Mirassol;30423;11193
+Ourinhos;28947;10581
+Monte Alto;27964;5145
+FernandÃ³polis;27939;9239
+Mococa;26879;7439
+Rio Grande da Serra;26609;12007
+Adamantina;26504;7046
+Porto Feliz;26384;8984
+Serrana;26327;8785
+Artur Nogueira;25112;9886
+SÃ£o JosÃ© do Rio Pardo;25021;5872
+TietÃª;24825;6462
+Cerquilho;24625;7157
+Pontal;24316;4274
+ItanhaÃ©m;24314;13203
+GuaÃ­ra;24275;4454
+Rio das Pedras;24173;6229
+SÃ£o SebastiÃ£o;23555;10296
+Bertioga;23291;10517
+Vargem Grande Paulista;23273;12722
+Itapeva;23157;8046
+SÃ£o Joaquim da Barra;22954;5838
+Taquaritinga;22421;6814
+Cravinhos;22202;8764
+Pedreira;21730;5904
+Jarinu;20959;9409
+AmÃ©rico Brasiliense;20805;5781
+JardinÃ³polis;20773;9829
+Salto de Pirapora;20763;7316
+Guariba;20348;4595
+EspÃ­rito Santo do Pinhal;20309;5408
+IbiÃºna;20229;7267
+Embu-GuaÃ§u;20123;11028
+Ituverava;19667;4646
+Pederneiras;19618;5215
+Andradina;19103;5729
+Santa Isabel;18637;8603
+Batatais;18537;7089
+Pitangueiras;18199;4889
+TremembÃ©;18059;9579
+PenÃ¡polis;17889;6686
+SÃ£o Manuel;17794;4246
+Descalvado;17688;6344
+Ubatuba;17680;8384
+Barrinha;17015;5313
+PeruÃ­be;16627;8954
+Santa Cruz do Rio Pardo;16585;3980
+Ibitinga;16122;4054
+AraÃ§oiaba da Serra;16046;7509
+Vargem Grande do Sul;16015;4450
+Jales;15769;6836
+Barra Bonita;15442;5035
+IracemÃ¡polis;15426;5607
+TupÃ£;15399;6144
+Monte AprazÃ­vel;15167;4764
+Registro;14965;6738
+Santa Cruz das Palmeiras;14842;4300
+ItÃ¡polis;14786;3906
+Santa Rosa de Viterbo;14436;4605
+Igarapava;14297;4052
+Morro Agudo;14091;3974
+Novo Horizonte;13713;4251
+Agudos;13696;5002
+SÃ£o Pedro;13384;5511
+IbatÃ©;13198;4880
+JosÃ© BonifÃ¡cio;13062;5574
+AlumÃ­nio;12911;4131
+MongaguÃ¡;12616;8256
+Cachoeira Paulista;12286;4648
+CordeirÃ³polis;12207;3886
+Guararapes;12148;3679
+ValparaÃ­so;12012;2641
+Campos do JordÃ£o;11994;5570
+PradÃ³polis;11755;4042
+Bady Bassitt;11718;6508
+Piedade;11559;5109
+Guararema;11302;7248
+Santa FÃ© do Sul;11092;4471
+Santo AntÃ´nio de Posse;11068;4034
+PromissÃ£o;10963;4378
+IperÃ³;10918;4664
+IgaraÃ§u do TietÃª;10870;2393
+Santa Gertrudes;10804;3067
+PompÃ©ia;10615;2094
+Viradouro;10406;2559
+Presidente Venceslau;10309;4513
+Santa Rita do Passa Quatro;10203;4651
+Pirapozinho;10196;3762
+Ilhabela;10043;4020
+Laranjal Paulista;9975;3250
+Potirendaba;9907;3786
+MiguelÃ³polis;9899;1768
+Charqueada;9897;3878
+GarÃ§a;9807;4231
+GuapiaÃ§u;9782;4213
+Tanabi;9772;4168
+Colina;9678;2277
+AraÃ§ariguama;9569;5053
+Dracena;9569;4563
+Ilha Solteira;9517;4238
+Cajati;9422;2815
+Ãlvares Machado;9420;4026
+Brodowski;9338;5694
+ParaguaÃ§u Paulista;9273;3868
+Bom Jesus dos PerdÃµes;9233;4890
+Osvaldo Cruz;9218;3544
+Cajuru;8907;3482
+Aparecida;8851;4028
+LuÃ­s AntÃ´nio;8737;2823
+Macatuba;8683;2586
+Conchal;8649;3521
+AguaÃ­;8648;3751
+Serra Negra;8620;3992
+Presidente EpitÃ¡cio;8608;3723
+CÃ¢ndido Mota;8400;3154
+Engenheiro Coelho;8304;3694
+IpuÃ£;8251;2151
+Rancharia;8079;3134
+Teodoro Sampaio;7743;2481
+QuatÃ¡;7623;1702
+Regente FeijÃ³;7561;3288
+Bariri;7457;2705
+Itatinga;7434;2360
+Casa Branca;7413;3956
+Holambra;7410;4478
+Piracaia;7365;4620
+Pindorama;7346;2511
+Nova Granada;7318;3311
+Socorro;7258;4085
+Santa AdÃ©lia;7199;2206
+Pereira Barreto;7113;2713
+SÃ£o SimÃ£o;6986;3556
+TambaÃº;6787;3246
+MirandÃ³polis;6730;2081
+Monte Azul Paulista;6620;2523
+PirajuÃ­;6436;3107
+GuarÃ¡;6419;2527
+Nova Europa;6359;1412
+Dois CÃ³rregos;6270;2357
+Elias Fausto;6172;3297
+ItararÃ©;6116;2843
+Brotas;6115;2951
+Saltinho;5919;2890
+SeverÃ­nia;5904;1969
+Biritiba-Mirim;5842;3630
+Pirapora do Bom Jesus;5820;3892
+Angatuba;5782;2017
+Rafard;5754;2530
+Sales Oliveira;5704;2563
+CapÃ£o Bonito;5545;3127
+Piratininga;5436;3436
+Palmital;5416;2419
+Paraibuna;5344;3230
+Dumont;5323;2818
+MartinÃ³polis;5289;2454
+Pilar do Sul;5255;2611
+Santo AnastÃ¡cio;5213;2635
+Morungaba;5212;2063
+CatiguÃ¡;5192;1310
+Castilho;5154;1889
+Monte Alegre do Sul;5111;2891
+Piraju;4945;2799
+Palestina;4915;1884
+Estiva Gerbi;4887;1827
+Palmares Paulista;4862;1528
+CafelÃ¢ndia;4856;2322
+ItaÃ­;4853;2156
+GuaiÃ§ara;4850;2162
+TabapuÃ£;4802;1954
+Mirante do Paranapanema;4758;1708
+Santa LÃºcia;4706;1810
+Guaraci;4589;1594
+AreiÃ³polis;4578;1356
+IbirÃ¡;4577;2179
+UrupÃªs;4571;2233
+Capela do Alto;4480;2593
+Presidente Bernardes;4478;1922
+Dobrada;4454;1678
+PatrocÃ­nio Paulista;4420;1529
+Itajobi;4389;2114
+Valentim Gentil;4342;1831
+Cedral;4257;3063
+JunqueirÃ³polis;4239;1789
+OrindiÃºva;4229;1235
+Vargem;4225;2530
+Tabatinga;4204;1332
+General Salgado;4157;1766
+RincÃ£o;4156;2225
+Itirapina;4119;2672
+Ãguas de LindÃ³ia;4104;2414
+Ariranha;4077;1417
+Santa Ernestina;4051;1582
+NazarÃ© Paulista;4045;2659
+Ipaussu;4041;1397
+Auriflama;4040;2181
+Santa Branca;4013;2741
+Boa EsperanÃ§a do Sul;3992;1914
+Dourado;3939;1357
+Pedregulho;3895;1588
+TarumÃ£;3808;1433
+Juquitiba;3747;2864
+Bastos;3705;1838
+Terra Roxa;3690;1161
+SÃ£o Miguel Arcanjo;3679;1985
+ApiaÃ­;3626;1702
+Uchoa;3618;2374
+MaracaÃ­;3606;1454
+AltinÃ³polis;3603;2290
+Nuporanga;3576;1603
+SÃ£o LourenÃ§o da Serra;3510;2763
+Ouroeste;3504;1450
+Buritama;3476;2042
+Tupi Paulista;3448;1669
+Nhandeara;3388;1950
+LucÃ©lia;3369;1754
+Iacanga;3361;1233
+GuataparÃ¡;3323;1670
+Piquete;3315;1990
+CesÃ¡rio Lange;3301;1903
+Pinhalzinho;3283;2344
+SalesÃ³polis;3198;2248
+MunicÃ­pio ignorado - SP;3195;1605
+Bocaina;3189;1313
+Cardoso;3134;1568
+ParaÃ­so;3056;1376
+BÃ¡lsamo;3052;2048
+Nova AlianÃ§a;3009;1619
+Aramina;2995;1191
+Paulo de Faria;2991;1291
+Pirangi;2977;1823
+Serra Azul;2972;2006
+Lavrinhas;2962;968
+Caconde;2947;1510
+Roseira;2939;1867
+Chavantes;2890;1485
+Potim;2883;1473
+RiolÃ¢ndia;2829;1167
+Neves Paulista;2810;1830
+RibeirÃ£o Bonito;2796;1871
+Cosmorama;2739;1393
+Duartina;2731;1703
+Getulina;2643;1483
+IcÃ©m;2638;1536
+Macaubal;2637;1385
+Tapiratiba;2634;1444
+GaviÃ£o Peixoto;2633;1162
+Jacupiranga;2615;1847
+Ãguas da Prata;2592;1828
+Santo AntÃ´nio do AracanguÃ¡;2587;826
+Clementina;2553;816
+Pariquera-AÃ§u;2551;1581
+Santa Albertina;2550;910
+Planalto;2487;860
+IpeÃºna;2418;1462
+Paranapanema;2403;1477
+JoanÃ³polis;2400;1696
+IgaratÃ¡;2383;1678
+Mineiros do TietÃª;2377;1308
+Sud Mennucci;2354;991
+Cerqueira CÃ©sar;2324;1587
+Vera Cruz;2309;1551
+Taquarituba;2296;1565
+Jambeiro;2277;1684
+Borborema;2274;1324
+Sandovalina;2250;592
+SuzanÃ¡polis;2236;660
+Itobi;2223;1347
+MendonÃ§a;2185;1113
+Buritizal;2183;662
+Motuca;2183;1092
+Cristais Paulista;2178;1100
+Oriente;2177;953
+Ãguas de SÃ£o Pedro;2142;1743
+Iguape;2141;1602
+Jaci;2119;1267
+Avanhandava;2095;1085
+SÃ£o SebastiÃ£o da Grama;2093;1443
+Miracatu;2073;1435
+Cajobi;2050;1246
+Estrela d'Oeste;2040;1249
+Nova Campina;2037;552
+DivinolÃ¢ndia;2021;1251
+IrapuÃ£;2009;1023
+FlÃ³rida Paulista;1989;920
+ColÃ´mbia;1961;1007
+AmÃ©rico de Campos;1959;1188
+Nova IndependÃªncia;1922;416
+Bernardino de Campos;1906;933
+JuquiÃ¡;1891;1388
+Conchas;1887;1371
+Alfredo Marcondes;1856;1030
+Rosana;1839;1430
+Fernando Prestes;1836;1120
+JoÃ£o Ramalho;1825;596
+Jaborandi;1823;861
+SÃ£o Luiz do Paraitinga;1818;1443
+Pardinho;1809;1196
+Pacaembu;1805;1206
+SÃ£o Bento do SapucaÃ­;1804;1409
+Quintana;1793;530
+SÃ£o Pedro do Turvo;1792;855
+Novais;1791;768
+Queluz;1749;1169
+Torrinha;1737;1008
+SebastianÃ³polis do Sul;1733;710
+ParapuÃ£;1731;1054
+TapiraÃ­;1701;770
+CorumbataÃ­;1696;970
+ItaberÃ¡;1671;867
+Salto Grande;1665;1044
+Bofete;1634;1011
+Cunha;1633;1287
+SÃ£o JosÃ© da Bela Vista;1628;861
+IepÃª;1626;1094
+TaiÃºva;1626;1089
+Santo AntÃ´nio do Jardim;1613;933
+Taciba;1612;925
+ElisiÃ¡rio;1603;762
+Restinga;1602;869
+Bilac;1577;1145
+UrÃ¢nia;1565;977
+IpiguÃ¡;1550;1291
+TrÃªs Fronteiras;1522;931
+Tarabai;1515;939
+Sabino;1513;950
+Itariri;1508;1219
+Bento de Abreu;1486;579
+ItapuÃ­;1475;1033
+Poloni;1474;1116
+Onda Verde;1473;911
+TaquarivaÃ­;1468;658
+Mombuca;1434;966
+Sales;1419;886
+Bananal;1415;1207
+LindÃ³ia;1386;890
+Vista Alegre do Alto;1375;971
+Coroados;1368;803
+ReginÃ³polis;1364;843
+Narandiba;1352;669
+GuarantÃ£;1328;871
+Ubarana;1325;793
+Arealva;1324;1030
+NipoÃ£;1324;795
+AnalÃ¢ndia;1310;903
+Monte Castelo;1307;394
+Estrela do Norte;1289;625
+Ãguas de Santa BÃ¡rbara;1275;925
+HerculÃ¢ndia;1268;770
+Palmeira d'Oeste;1261;904
+Jumirim;1255;734
+Tuiuti;1250;865
+Piacatu;1230;675
+Canas;1211;847
+CananÃ©ia;1210;910
+Alambari;1191;801
+Canitar;1191;679
+Santa Cruz da ConceiÃ§Ã£o;1185;904
+Meridiano;1182;676
+Altair;1181;588
+Populina;1177;528
+Santa Maria da Serra;1149;704
+ItirapuÃ£;1139;632
+Indiana;1134;829
+PratÃ¢nia;1131;622
+Rifaina;1122;622
+Fartura;1112;855
+RinÃ³polis;1105;765
+Anhumas;1105;722
+GuaraÃ§aÃ­;1103;687
+Manduri;1084;817
+BoracÃ©ia;1082;717
+EmbaÃºba;1077;622
+Panorama;1071;848
+Nova Castilho;1069;277
+EchaporÃ£;1065;735
+Porangaba;1063;910
+Santo AntÃ´nio do Pinhal;1063;945
+Iacri;1057;749
+BraÃºna;1021;609
+Eldorado;1019;857
+Adolfo;1016;718
+SantÃ³polis do AguapeÃ­;1011;407
+AvaÃ­;1007;631
+Nova LuzitÃ¢nia;1001;506
+RubiÃ¡cea;999;421
+Pedra Bela;993;711
+Irapuru;986;599
+Arandu;980;692
+GÃ¡lia;980;528
+Pontes Gestal;978;507
+TaiaÃ§u;963;804
+Sete Barras;963;821
+SarapuÃ­;956;832
+Jeriquara;947;484
+Buri;943;802
+Iaras;937;594
+Ouro Verde;931;497
+Ilha Comprida;926;793
+Ibirarema;924;686
+Pereiras;912;633
+GuaimbÃª;903;670
+Piquerobi;902;596
+Monteiro Lobato;900;827
+Magda;887;633
+LuiziÃ¢nia;886;392
+Marapoama;880;664
+Euclides da Cunha Paulista;868;620
+SalmourÃ£o;848;411
+GastÃ£o Vidigal;828;559
+MirassolÃ¢ndia;791;698
+CÃ¢ndido Rodrigues;791;579
+Silveiras;780;589
+Ãlvares Florence;776;530
+PongaÃ­;774;620
+Presidente Alves;772;570
+Queiroz;759;291
+LavÃ­nia;757;497
+Santo Expedito;756;594
+RibeirÃ£o Branco;755;535
+GuareÃ­;754;628
+Floreal;714;604
+Borebi;700;401
+Pontalinda;694;398
+RibeirÃ£o Corrente;684;413
+GuzolÃ¢ndia;683;537
+Itapura;682;573
+CaiuÃ¡;681;487
+IndiaporÃ£;678;446
+CabrÃ¡lia Paulista;676;523
+Itaporanga;665;564
+Aparecida d'Oeste;664;479
+PaulicÃ©ia;662;502
+Gabriel Monteiro;660;417
+Murutinga do Sul;656;429
+JÃºlio Mesquita;654;490
+Pedro de Toledo;648;584
+Barbosa;648;543
+Taquaral;645;429
+Natividade da Serra;634;413
+EmilianÃ³polis;634;392
+RibeirÃ£o Grande;628;506
+RibeirÃ£o do Sul;624;472
+SÃ£o JoÃ£o do Pau d'Alho;623;253
+Platina;611;343
+Alto Alegre;601;460
+Anhembi;599;452
+MacedÃ´nia;587;501
+Caiabu;577;421
+Santo AntÃ´nio da Alegria;563;489
+RubinÃ©ia;561;443
+ParanapuÃ£;558;427
+Campina do Monte Alegre;555;465
+Parisi;548;400
+EspÃ­rito Santo do Turvo;539;377
+Mira Estrela;513;434
+Brejo Alegre;500;376
+GlicÃ©rio;487;424
+LupÃ©rcio;484;372
+RedenÃ§Ã£o da Serra;483;288
+InÃºbia Paulista;477;381
+OcauÃ§u;461;411
+Bom Sucesso de ItararÃ©;459;312
+Pedrinhas Paulista;458;413
+MonÃ§Ãµes;455;376
+TuriÃºba;455;384
+Santa Rita d'Oeste;454;369
+Nova Guataporanga;445;241
+Quadra;440;368
+Nantes;437;314
+Guapiara;432;399
+PedranÃ³polis;424;363
+Santa Mercedes;420;326
+Lagoinha;416;384
+MariÃ¡polis;404;281
+Campos Novos Paulista;395;357
+MesÃ³polis;391;235
+Zacarias;386;346
+LutÃ©cia;386;313
+Itaju;383;294
+Trabiju;367;271
+Lourdes;367;299
+SÃ£o Francisco;361;334
+SÃ£o JoÃ£o das Duas Pontes;356;319
+Ubirajara;352;303
+SarutaiÃ¡;347;258
+MarabÃ¡ Paulista;346;292
+TaguaÃ­;328;300
+Ãlvaro de Carvalho;326;240
+DolcinÃ³polis;326;244
+CÃ¡ssia dos Coqueiros;323;291
+Ribeira;323;158
+FlorÃ­nia;320;254
+SÃ£o JoÃ£o de Iracema;314;238
+Guarani d'Oeste;306;243
+UniÃ£o Paulista;303;258
+SÃ£o JosÃ© do Barreiro;288;293
+RibeirÃ£o dos Ãndios;288;237
+Areias;287;274
+Riversul;282;221
+PaulistÃ¢nia;282;242
+Santa Cruz da EsperanÃ§a;278;265
+Oscar Bressane;278;258
+AspÃ¡sia;276;232
+Santa Clara d'Oeste;275;259
+Barra do Turvo;272;231
+VitÃ³ria Brasil;262;196
+LucianÃ³polis;260;232
+AlvinlÃ¢ndia;255;223
+Turmalina;253;228
+CruzÃ¡lia;243;208
+ItaÃ³ca;242;223
+BorÃ¡;241;162
+Sagres;233;197
+Dirce Reis;229;179
+Santa Salete;229;215
+ItapirapuÃ£ Paulista;226;164
+Ãleo;221;211
+Santana da Ponte Pensa;208;197
+Balbinos;208;196
+Nova CanaÃ£ Paulista;207;168
+Coronel Macedo;201;166
+Uru;191;177
+Timburi;170;156
+MarinÃ³polis;155;136
+Arco-Ãris;154;136
+Torre de Pedra;149;146
+Flora Rica;148;122
+Pracinha;135;108
+Iporanga;127;119
+ArapeÃ­;115;110
+TejupÃ¡;105;103
+FernÃ£o;100;96
+Barra do ChapÃ©u;87;81
+BarÃ£o de Antonina;53;51

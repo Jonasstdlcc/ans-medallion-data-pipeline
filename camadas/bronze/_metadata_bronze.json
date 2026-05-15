@@ -1,0 +1,9 @@
+{
+  "layer": "bronze",
+  "format": "parquet",
+  "timestamp": "2026-05-13T23:15:11.366342",
+  "rows": 19660,
+  "columns": 22,
+  "source_file": "c:\\MeuPipeline_ANS\\dados\\pda-024-icb-AC-2025_08.csv",
+  "spark_version": "4.1.1"
+}
