@@ -1,0 +1,42 @@
+{
+  "titulo": "Pipeline ANS - Arquitetura Medalhão",
+  "data_execucao": "2026-05-14T23:23:51.326437",
+  "estado": "AC",
+  "resumo_camadas": {
+    "bronze": {
+      "total_linhas": 4823092,
+      "total_colunas": 22,
+      "formato": "Parquet",
+      "caminho": "c:\\MeuPipeline_ANS\\camadas\\bronze\\parquet"
+    },
+    "silver": {
+      "total_linhas": 4823092,
+      "linhas_removidas": 0,
+      "formato": "Parquet",
+      "caminho": "c:\\MeuPipeline_ANS\\camadas\\silver\\parquet"
+    },
+    "gold": {
+      "query_a_top_operadoras": {
+        "caminho": "c:\\MeuPipeline_ANS\\camadas\\gold\\Query_A_Top5_Operadoras.csv",
+        "descricao": "Top 5 operadoras com maior número de beneficiários",
+        "formato": "CSV"
+      },
+      "query_b_faixa_etaria": {
+        "caminho": "c:\\MeuPipeline_ANS\\camadas\\gold\\Query_B_Faixa_Etaria.csv",
+        "descricao": "Análise de faixa etária com número de beneficiários",
+        "formato": "CSV"
+      },
+      "query_c_municipios": {
+        "caminho": "c:\\MeuPipeline_ANS\\camadas\\gold\\Query_C_Beneficiarios_Por_Municipio.csv",
+        "descricao": "Beneficiários por município (ordenado decrescente)",
+        "formato": "CSV"
+      }
+    }
+  },
+  "otimizacoes": {
+    "formato_armazenamento": "Parquet para intermediários (Bronze/Silver), CSV para resultados (Gold)",
+    "compressao": "Reduz espaço em disco em ~70% vs CSV",
+    "cache": "DataFrames em cache antes de múltiplas operações",
+    "evitar_pandas_conversion": "Sem .toPandas() para datasets grandes (usamos apenas para resultado final)"
+  }
+}
