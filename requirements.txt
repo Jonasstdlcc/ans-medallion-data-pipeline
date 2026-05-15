@@ -1,0 +1,22 @@
+# Requirements - Pipeline ANS - Arquitetura Medalhão
+# ===================================================
+# Dependências do projeto para processamento de dados da ANS
+
+# ===== CORE DEPENDENCIES =====
+pyspark>=3.3.0,<4.0.0
+pandas>=1.5.0
+numpy>=1.23.0
+pyarrow>=10.0.0
+
+# ===== JUPYTER ENVIRONMENT =====
+jupyter>=1.0.0
+jupyterlab>=3.5.0
+ipython>=8.0.0
+findspark>=2.0.1
+
+# ===== DATA VISUALIZATION =====
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ===== UTILITIES =====
+python-dateutil>=2.8.2
